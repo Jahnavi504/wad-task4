@@ -1,0 +1,89 @@
+body {
+    font-family: Arial;
+    margin: 10px;
+    background-color: #7fafa6;
+}
+
+.top {
+    display: flex;
+    height: 20vh;
+}
+
+.logo {
+    width: 20%;
+}
+
+.heading {
+    width: 80%;
+    text-align: center;
+}
+
+.horizontal {
+    height: 10vh;
+    background-color: rgb(3, 80, 80);
+    text-align: center;
+    padding-top: 15px;
+}
+
+.horizontal a {
+    color: rgb(18, 19, 19);
+    font-weight: bold;
+    padding: 5px 10px;
+    text-decoration: none;
+}
+
+.main {
+    display: flex;
+    height: 70vh;
+}
+
+.vertical {
+    width: 20%;
+}
+
+.vertical a {
+    color: rgb(11, 73, 70);
+    text-decoration: none;
+}
+
+.content {
+    width: 80%;
+    background-color: white;
+    padding: 10px;
+    overflow-y: auto;
+}
+
+.page {
+    display: none;
+}
+
+.page:target {
+    display: block;
+}
+
+h1 {
+    color: rgb(7, 100, 96);
+    text-align: center;
+}
+
+h2 {
+    color: rgb(7, 100, 96);
+    text-align: center;
+}
+
+h3 {
+    color: rgb(7, 100, 96);
+}
+
+h4 {
+    color: rgb(7, 100, 96);
+}
+
+p {
+    font-size: 16px;
+}
+
+img {
+    display: block;
+    margin: auto;
+}
